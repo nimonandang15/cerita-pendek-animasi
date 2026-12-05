@@ -4,29 +4,13 @@
 [![rank](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/nimonandang15/cerita-pendek-animasi/rank.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 [![reward](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/nimonandang15/cerita-pendek-animasi/reward.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 
-Satu cerita pendek berbahasa Indonesia, maksimal 1000 karakter, untuk kompetisi "Cerita Pendek Terbaik untuk Animasi AI". Cerita paling orisinal, paling emosional, dan paling mudah divisualisasikan menjadi animasi AI menang.
+Cerita pendek berbahasa Indonesia untuk "Cerita Pendek Terbaik untuk Animasi AI": satu cerita, maksimal 1000 karakter, yang paling orisinal, paling emosional, dan paling mudah divisualisasikan sebagai animasi.
 
-## Cerita: Ember Merah dari Lantai Dua Belas
+## Cerita: Sepatu Merah di Rak Paling Atas
 
-> Setiap sore, Raka menurunkan ember merah dari balkon lantai dua belas dengan tali tambang. Di bawah, Mak Ijah menunggu di gerobak gorengannya.
->
-> "Pisang goreng dua, Mak!" teriak Raka, lalu menarik talinya dua kali, kode mereka.
->
-> Mak Ijah memasukkan pisang ke ember. "Dua ribu, Nak!"
->
-> Suatu hari Raka bertanya pada ibunya, "Kenapa Mak Ijah tidak pernah melihat ke atas?"
->
-> "Matanya sudah tidak bisa melihat, Nak," kata ibu. "Ia mengenalmu dari tarikan tali."
->
-> Besok keluarga Raka pindah. Sore itu ia menurunkan ember untuk terakhir kalinya. Ember naik dengan berat berbeda: di dalamnya, bukan pisang, sebuah kaleng kecil berisi tanaman cabai, dan selembar kertas.
->
-> "Untuk rumah barumu," tulis Mak Ijah. "Kalau rindu, turunkan saja embermu. Aku di sini, di bawah."
->
-> Raka berlari menuruni dua belas lantai, pertama kalinya ia turun. Di bawah, Mak Ijah menggenggam tangannya.
->
-> "Aku tidak bisa melihat wajahmu, Nak," katanya. "Tapi aku hafal tarikan talimu."
+> Di sudut Stasiun Tugu, Pak Wiryo menambal sepatu di bawah lampu neon yang berkedip. Setiap pagi ia menata sepatu-sepatu yang ditinggalkan: yang solnya lepas, yang haknya patah, yang talinya hilang. Di rak paling atas ada sepasang sepatu merah kecil, mengilap, tidak pernah diambil siapa pun selama sembilan tahun. Suatu sore, seorang perempuan muda berhenti di kiosnya. "Sepatu merah itu," katanya pelan, "dulu milik saya." Ia bercerita: umur tujuh tahun, ia berlari mengejar kereta bersama ayahnya, sepatunya robek, ayahnya berjanji memperbaikinya besok — tapi ayahnya tidak pernah kembali dari perjalanan itu. Pak Wiryo mengambil sepatu itu, mengelap debunya, dan mengembalikannya dengan kedua tangan. Perempuan itu memakainya, melangkah tiga kali, lalu tersenyum sambil menangis. "Pas," katanya. "Akhirnya pas." Malam itu, untuk pertama kalinya dalam sembilan tahun, rak paling atas kosong.
 
-943 karakter. Tiga ketukan visual untuk animator — ember merah meluncur turun di antara balkon, gerobak gorengan berasap di bawah, bocah berlari menuruni dua belas lantai — dan satu pembalikan di akhir: Mak Ijah ternyata buta, ia mengenal Raka hanya dari tarikan talinya.
+893 karakter. Tiga gambar yang bisa digambar shot demi shot — kios sol sepatu di bawah lampu neon yang berkedip, rak paling atas dengan sepasang sepatu merah mengilap, perempuan itu melangkah tiga kali dengan sepatu yang akhirnya pas — dan satu pembalikan di akhir: sepatu itu menunggu sembilan tahun bukan karena dilupakan, melainkan karena pemiliknya belum berani kembali.
 
 ## Run it
 
@@ -34,7 +18,7 @@ Satu cerita pendek berbahasa Indonesia, maksimal 1000 karakter, untuk kompetisi 
 node main.ts
 ```
 
-`main.ts` writes the story to `/output/entry.txt` (943 bytes, no trailing newline) and refuses loudly if the text ever leaves the 1–1000-character gate.
+`main.ts` menulis cerita ke `/output/entry.txt` (893 karakter, tanpa trailing newline) dan gagal keras kalau teksnya keluar dari gate 1–1000 karakter.
 
 ---
 

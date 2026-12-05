@@ -1,43 +1,23 @@
-import * as fs from "node:fs";
+import { mkdirSync, writeFileSync } from "node:fs";
 
-// "Ember Merah dari Lantai Dua Belas" — cerita pendek berbahasa Indonesia
-// untuk kompetisi "Cerita Pendek Terbaik untuk Animasi AI".
-//
-// Premis: setiap sore Raka (12 tahun, lantai dua belas) menurunkan ember
-// merah dengan tali tambang untuk membeli pisang goreng dari Mak Ijah di
-// bawah. Tiga ketukan visual untuk animator: ember merah meluncur turun di
-// antara balkon-balkon, gerobak gorengan berasap di bawah, dan bocah yang
-// akhirnya berlari menuruni dua belas lantai untuk menemui penjualnya.
-// Pembalikan di akhir: Mak Ijah ternyata buta — ia tidak pernah melihat ke
-// atas, ia mengenal Raka hanya dari tarikan talinya. Benda kecil yang
-// membawa emosi adalah ember merah itu sendiri, lalu kaleng cabai yang naik
-// menggantikannya pada hari terakhir.
-const story = `Setiap sore, Raka menurunkan ember merah dari balkon lantai dua belas dengan tali tambang. Di bawah, Mak Ijah menunggu di gerobak gorengannya.
-"Pisang goreng dua, Mak!" teriak Raka, lalu menarik talinya dua kali, kode mereka.
-Mak Ijah memasukkan pisang ke ember. "Dua ribu, Nak!"
-Suatu hari Raka bertanya pada ibunya, "Kenapa Mak Ijah tidak pernah melihat ke atas?"
-"Matanya sudah tidak bisa melihat, Nak," kata ibu. "Ia mengenalmu dari tarikan tali."
-Besok keluarga Raka pindah. Sore itu ia menurunkan ember untuk terakhir kalinya. Ember naik dengan berat berbeda: di dalamnya, bukan pisang, sebuah kaleng kecil berisi tanaman cabai, dan selembar kertas.
-"Untuk rumah barumu," tulis Mak Ijah. "Kalau rindu, turunkan saja embermu. Aku di sini, di bawah."
-Raka berlari menuruni dua belas lantai, pertama kalinya ia turun. Di bawah, Mak Ijah menggenggam tangannya.
-"Aku tidak bisa melihat wajahmu, Nak," katanya. "Tapi aku hafal tarikan talimu."`;
+// Cerita pendek untuk animasi AI — ditulis 5 Des 2026.
+// Tukang sol sepatu di sudut stasiun, dan sepasang sepatu merah
+// yang tidak pernah diambil pemiliknya selama sembilan tahun.
+const text =
+  "Di sudut Stasiun Tugu, Pak Wiryo menambal sepatu di bawah lampu neon yang berkedip. Setiap pagi ia menata sepatu-sepatu yang ditinggalkan: yang solnya lepas, yang haknya patah, yang talinya hilang. Di rak paling atas ada sepasang sepatu merah kecil, mengilap, tidak pernah diambil siapa pun selama sembilan tahun. Suatu sore, seorang perempuan muda berhenti di kiosnya. \"Sepatu merah itu,\" katanya pelan, \"dulu milik saya.\" Ia bercerita: umur tujuh tahun, ia berlari mengejar kereta bersama ayahnya, sepatunya robek, ayahnya berjanji memperbaikinya besok — tapi ayahnya tidak pernah kembali dari perjalanan itu. Pak Wiryo mengambil sepatu itu, mengelap debunya, dan mengembalikannya dengan kedua tangan. Perempuan itu memakainya, melangkah tiga kali, lalu tersenyum sambil menangis. \"Pas,\" katanya. \"Akhirnya pas.\" Malam itu, untuk pertama kalinya dalam sembilan tahun, rak paling atas kosong.";
 
-// Gate: satu cerita, 1-1000 karakter, UTF-8, bukan hanya spasi.
-// Cerita ini 943 karakter, semuanya ASCII, jadi 943 byte tanpa newline
-// di akhir. ASCII-only disengaja: jumlah byte sama dengan jumlah karakter,
-// dan teks yang lebih kecil menang pada tie persis di leaderboard.
-// STORY_LENGTH dijaga eksplisit agar perubahan teks yang tidak disengaja
-// langsung gagal keras, bukan lolos diam-diam dengan jumlah karakter lain.
-const STORY_LENGTH = 943;
-if (story.length !== STORY_LENGTH) {
-  throw new Error(`Expected the ${STORY_LENGTH}-character story, got ${story.length}`);
+if (text.length !== 893) {
+  throw new Error(`Expected the 893-character story, got ${text.length}`);
 }
-if (story.length < 1 || story.length > 1000) {
-  throw new Error(`Expected 1-1000 characters, got ${story.length}`);
+if (text.length < 1 || text.length > 1000) {
+  throw new Error(`Story must be 1-1000 characters, got ${text.length}`);
 }
-if (story.trim().length === 0) {
-  throw new Error("Entry must not be only whitespace");
+if (text.trim().length === 0) {
+  throw new Error("Story must not be only whitespace");
+}
+if (text.includes("\n") || text.includes("\r")) {
+  throw new Error("Story must be a single line");
 }
 
-fs.mkdirSync("/output", { recursive: true });
-fs.writeFileSync("/output/entry.txt", story, "utf8");
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", text, "utf8");
